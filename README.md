@@ -101,7 +101,7 @@ It prints `Failed: The invoice feed is unavailable.`.
 
 ## Documentation
 
-The developer documentation describes ordering handlers, the fallback record, customizing the output, handler families for other boundaries, and every error message: [SuperKernel Exception Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/components/exception-dispatcher.md).
+The developer documentation describes ordering handlers, the fallback record, customizing the output, handler families for other boundaries, and every error message: [SuperKernel Exception Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/en/components/exception-dispatcher.md).
 
 ## License
 
