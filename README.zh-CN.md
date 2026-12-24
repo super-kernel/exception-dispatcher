@@ -101,7 +101,7 @@ php bin/report.php
 
 ## 文档
 
-开发者文档介绍了处理器的排序、兜底记录、自定义输出、其他边界的处理器家族，以及每条错误消息：[SuperKernel Exception Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/components/exception-dispatcher.zh-CN.md)。
+开发者文档介绍了处理器的排序、兜底记录、自定义输出、其他边界的处理器家族，以及每条错误消息：[SuperKernel Exception Dispatcher](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/exception-dispatcher.md)。
 
 ## 许可证
 
