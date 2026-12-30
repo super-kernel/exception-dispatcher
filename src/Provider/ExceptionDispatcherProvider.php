@@ -12,6 +12,13 @@ use SuperKernel\ExceptionDispatcher\ExceptionDispatcher;
 use SuperKernel\ExceptionDispatcher\Registry\ExceptionHandlerProvider;
 use SuperKernel\ExceptionDispatcher\Reporter\FallbackExceptionReporter;
 
+/**
+ * Creates the exception dispatcher.
+ *
+ * DI discovers it through #[FactoryProvider].
+ *
+ * @internal
+ */
 #[FactoryProvider(ExceptionDispatcherInterface::class)]
 final readonly class ExceptionDispatcherProvider
 {

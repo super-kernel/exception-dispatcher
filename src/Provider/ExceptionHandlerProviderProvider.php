@@ -12,6 +12,13 @@ use SuperKernel\Contract\AnnotationCollectorInterface;
 use SuperKernel\ExceptionDispatcher\Exception\InvalidExceptionHandlerDeclarationException;
 use SuperKernel\ExceptionDispatcher\Registry\ExceptionHandlerProvider;
 
+/**
+ * Creates the handler registry from the collected declarations.
+ *
+ * DI discovers it through #[FactoryProvider].
+ *
+ * @internal
+ */
 #[FactoryProvider(ExceptionHandlerProvider::class)]
 final readonly class ExceptionHandlerProviderProvider
 {
