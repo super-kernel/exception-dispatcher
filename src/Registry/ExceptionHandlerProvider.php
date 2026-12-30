@@ -19,6 +19,10 @@ use function is_a;
 use function sprintf;
 use function usort;
 
+/**
+ * Holds the handlers of every Attribute of the #[ExceptionHandler] family, created through the container and ordered
+ * by priority.
+ */
 final readonly class ExceptionHandlerProvider
 {
     /** @var list<ExceptionHandlerRegistration<ExceptionHandler>> */

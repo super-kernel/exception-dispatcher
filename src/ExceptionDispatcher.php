@@ -16,6 +16,10 @@ use Throwable;
 use function get_debug_type;
 use function sprintf;
 
+/**
+ * Passes an exception to every #[ExceptionHandler] whose type matches, and records it through the standard output
+ * logger when none completes.
+ */
 final readonly class ExceptionDispatcher implements ExceptionDispatcherInterface
 {
     /**
@@ -26,6 +30,10 @@ final readonly class ExceptionDispatcher implements ExceptionDispatcherInterface
      */
     private array $handlers;
 
+    /**
+     * @throws InvalidExceptionHandlerDeclarationException When a handler marked with #[ExceptionHandler] does not
+     *                                                     implement ExceptionHandlerInterface
+     */
     public function __construct(
         ExceptionHandlerProvider          $handlerProvider,
         private FallbackExceptionReporter $fallbackReporter,

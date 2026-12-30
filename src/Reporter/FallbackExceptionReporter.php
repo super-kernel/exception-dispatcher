@@ -9,7 +9,11 @@ use Throwable;
 
 use function sprintf;
 
-/** Records PHP's complete throwable string, including file, line, stack, and previous-exception chain. */
+/**
+ * Records PHP's complete throwable string, including file, line, stack, and previous-exception chain.
+ *
+ * @internal
+ */
 final readonly class FallbackExceptionReporter
 {
     public function __construct(private StdoutLoggerInterface $logger)
