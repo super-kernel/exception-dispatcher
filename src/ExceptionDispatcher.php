@@ -18,7 +18,9 @@ use function sprintf;
 
 /**
  * Passes an exception to every #[ExceptionHandler] whose type matches, and records it through the standard output
- * logger when none completes.
+ * logger when none completes. Developers receive it as ExceptionDispatcherInterface from the container.
+ *
+ * @internal
  */
 final readonly class ExceptionDispatcher implements ExceptionDispatcherInterface
 {
