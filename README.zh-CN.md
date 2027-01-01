@@ -76,7 +76,7 @@ $exceptions->dispatch(new RuntimeException('The invoice feed is unavailable.'));
 
 ```bash
 skernel build
-php bin/report.php
+skernel php bin/report.php
 ```
 
 它会打印 `Failed: The invoice feed is unavailable.`。

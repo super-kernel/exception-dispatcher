@@ -76,7 +76,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/report.php
+skernel php bin/report.php
 ```
 
 It prints `Failed: The invoice feed is unavailable.`.
